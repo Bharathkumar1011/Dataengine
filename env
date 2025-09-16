@@ -1,0 +1,25 @@
+# Environment Variables for Investor Data Scraper
+# API Keys and Configuration
+
+# Alpha Vantage API Key (for financial data)
+ALPHA_VANTAGE_API_KEY=your_alpha_vantage_api_key_here
+
+# Groq API Key (for AI feature extraction)
+GROQ_API_KEY=your_groq_api_key_here
+
+# Yahoo Finance API Key (optional, for extended data)
+YAHOO_FINANCE_API_KEY=your_yahoo_finance_api_key_here
+
+# Scraping Configuration
+USER_AGENT=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36
+
+# Rate Limiting (seconds between requests)
+REQUEST_DELAY=1
+
+# Output Configuration
+INVESTOR_DATA_FILE=investor_data.xlsx
+NEWS_DATA_FILE=investor_news.xlsx
+FEATURES_OUTPUT_FILE=extracted_features.json
+
+# Database Configuration (optional)
+# DATABASE_URL=sqlite:///investor_data.db
